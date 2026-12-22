@@ -308,7 +308,24 @@ function logout() {
 }
 
 // ===== SHOW RESULTS =====
+
+// Onno jaygay ADMIN_PASSWORD age theke thakle nicher line ta muche din
+const ADMIN_PASSWORD = "apnar-password";
+
+// Button eta call korbe (lock)
 function showResults() {
+    const pass = prompt("🔒 Admin password din:");
+    if (pass === null) return;
+
+    if (pass !== ADMIN_PASSWORD) {
+        alert("❌ Wrong password!");
+        return;
+    }
+    renderResults();
+}
+
+// Result dekhanor asol kaj
+function renderResults() {
     votesRef.once('value', (snapshot) => {
         const votesData = snapshot.val() || { cr: {}, acr: {}, votedStudents: [] };
         const resultsDiv = document.getElementById('results');
@@ -361,7 +378,6 @@ function showResults() {
         resultsDiv.innerHTML = html;
     });
 }
-
 // ===== EXPORT DATA =====
 function exportData() {
     const adminPass = prompt('🔐 Enter admin password to export data:');
