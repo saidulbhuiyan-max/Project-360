@@ -310,7 +310,7 @@ function logout() {
 // ===== SHOW RESULTS =====
 
 // Onno jaygay ADMIN_PASSWORD age theke thakle nicher line ta muche din
-const ADMIN_PASSWORD = "apnar-password";
+const ADMIN_PASSWORD = "Bhuiyan@322";
 
 // Button eta call korbe (lock)
 function showResults() {
